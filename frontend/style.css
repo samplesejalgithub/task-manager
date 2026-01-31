@@ -1,0 +1,56 @@
+body {
+  background: #f1f5f9;
+  font-family: Arial;
+}
+
+.container {
+  width: 400px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 8px 25px rgb(0,0,0,0.1);
+}
+h1{
+  text-align: center;
+  margin-bottom: 20px;
+}
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background: #1e40af;
+}
+
+li {
+  list-style: none;
+  background: #eef2ff;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.actions button {
+  margin-top: 5px;
+  background: #374151;
+}
+
+.actions button:last-child {
+  background: #dc2626;
+}
